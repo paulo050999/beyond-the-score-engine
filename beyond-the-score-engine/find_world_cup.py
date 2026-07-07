@@ -1,32 +1,9 @@
-import os
-import requests
-from dotenv import load_dotenv
+from services.football_api import FootballAPI
 
-load_dotenv()
 
-API_KEY = os.getenv("API_FOOTBALL_KEY")
-BASE_URL = "https://v3.football.api-sports.io"
+api = FootballAPI()
 
-headers = {
-    "x-apisports-key": API_KEY
-}
-
-params = {
-    "search": "World Cup"
-}
-
-response = requests.get(
-    f"{BASE_URL}/leagues",
-    headers=headers,
-    params=params,
-    timeout=20
-)
-
-data = response.json()
-
-print("Status:", response.status_code)
-print("Erros:", data.get("errors"))
-print("Resultados:", data.get("results"))
+data = api.search_leagues("World Cup")
 
 for item in data.get("response", []):
     league = item.get("league", {})
