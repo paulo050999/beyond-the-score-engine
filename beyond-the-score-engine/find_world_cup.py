@@ -1,4 +1,4 @@
-from services.football_api import FootballAPI
+from src.api.football_api import FootballAPI
 
 
 api = FootballAPI()
