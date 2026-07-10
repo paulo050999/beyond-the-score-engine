@@ -1,4 +1,5 @@
 import pandas as pd
+from services.ranking_service import generate_ranking
 
 from services.team_statistics_service import calculate_team_stats
 
@@ -16,10 +17,7 @@ if __name__ == "__main__":
     stats_df.index.name = "team"
     stats_df = stats_df.reset_index()
 
-    stats_df = stats_df.sort_values(
-        by=["points", "goal_difference", "goals_for"],
-        ascending=False,
-    )
+    stats_df = generate_ranking(stats_df)
 
     output_path = "data/analysis/world_cup_2022_team_stats.csv"
     stats_df.to_csv(output_path, index=False)
