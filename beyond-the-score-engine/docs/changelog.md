@@ -2,32 +2,68 @@
 
 All notable changes to this project will be documented in this file.
 
-The project follows a sprint-based development model and semantic versioning principles.
+This project follows Semantic Versioning and a sprint-based development workflow.
 
 ---
 
-## Current Version
-
-| Version | Sprint | Status |
-|----------|--------|--------|
-| 0.4.0 | Feature Engineering | 🚧 In Progress |
+# [0.4.5] - Sprint 4.5 - API Coverage Audit
 
 ## Added
 
-- Team Statistics Service.
-- Team statistics dataset generation.
-- Initial football analytics pipeline.
-- Professional project README.
-- Roadmap update.
+- MatchStatistics domain model.
+- StatisticsService for fixture statistics normalization.
+- API Coverage Audit module.
+- CoverageReport module.
+- Markdown report export.
+- JSON report export.
+- Statistics mapping constants.
+- Automatic API coverage analysis.
+- Coverage reporting pipeline.
 
 ## Changed
 
-- Project documentation improved.
-- Repository presentation redesigned.
+- Refactored statistics normalization architecture.
+- Centralized API statistics mapping.
+- Improved separation of responsibilities.
+- Improved project modularity.
+
+## Tests
+
+- Added StatisticsService unit tests.
+- API integration validation.
+- Total automated test suite expanded to 15 passing tests.
 
 ---
 
-# [0.3.0] - Data Foundation Completed
+# [0.4.0] - Sprint 4 - Feature Engineering
+
+## Added
+
+- Derived performance metrics.
+- Ranking Service.
+- Automated unit tests.
+- Clean Sheets metric.
+- Failed To Score metric.
+- Team Statistics Service.
+- Team statistics dataset generation.
+- Initial football analytics pipeline.
+
+## Changed
+
+- Refactored Team Statistics Service.
+- Improved modularity.
+- Improved statistics calculation.
+- Repository presentation redesigned.
+- Project documentation improved.
+- Professional project README.
+
+## Internal
+
+- Introduced reusable ranking engine.
+
+---
+
+# [0.3.0] - Sprint 3 - Data Foundation
 
 ## Added
 
@@ -40,12 +76,12 @@ The project follows a sprint-based development model and semantic versioning pri
 
 ## Changed
 
-- Services organization improved.
-- Data directory standardized.
+- Standardized data directory structure.
+- Improved services organization.
 
 ---
 
-# [0.2.0] - Core API Layer
+# [0.2.0] - Sprint 2 - Core API Layer
 
 ## Added
 
@@ -57,39 +93,16 @@ The project follows a sprint-based development model and semantic versioning pri
 ## Changed
 
 - API abstraction.
-- Project architecture.
+- Improved project architecture.
 
 ---
 
-# [0.1.0] - Genesis
+# [0.1.0] - Sprint 1 - Genesis
 
 ## Added
 
 - Initial repository structure.
-- Project documentation.
 - Vision document.
 - Metrics document.
+- Project documentation.
 - Basic API integration.
-
----
-
-## Upcoming
-
-### Sprint 4
-
-- Advanced Team Metrics
-- Ranking Engine
-- Beyond Score Index (BSI)
-- Team Profiles
-
-### Sprint 5
-
-- Predictive Analytics
-- Match Simulation
-- Team Strength Model
-
-### Sprint 6
-
-- Visualization Platform
-- Dashboard
-- REST API

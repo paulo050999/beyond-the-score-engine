@@ -1,0 +1,200 @@
+{
+  "league_id": 39,
+  "season": 2024,
+  "requested_sample_size": 5,
+  "audited_fixtures": 5,
+  "coverage": {
+    "possession": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "shots": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "shots_on_target": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "shots_off_target": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "blocked_shots": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "corners": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "fouls": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "yellow_cards": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "red_cards": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "passes": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "accurate_passes": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "pass_accuracy": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "offsides": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "goalkeeper_saves": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    },
+    "expected_goals": {
+      "available": 5,
+      "total": 5,
+      "coverage": 100.0
+    }
+  },
+  "fixtures": [
+    {
+      "fixture_id": 1208396,
+      "date": "2025-05-25T15:00:00+00:00",
+      "home_team": "Liverpool",
+      "away_team": "Crystal Palace",
+      "coverage": {
+        "possession": true,
+        "shots": true,
+        "shots_on_target": true,
+        "shots_off_target": true,
+        "blocked_shots": true,
+        "corners": true,
+        "fouls": true,
+        "yellow_cards": true,
+        "red_cards": true,
+        "passes": true,
+        "accurate_passes": true,
+        "pass_accuracy": true,
+        "offsides": true,
+        "goalkeeper_saves": true,
+        "expected_goals": true
+      }
+    },
+    {
+      "fixture_id": 1208400,
+      "date": "2025-05-25T15:00:00+00:00",
+      "home_team": "Southampton",
+      "away_team": "Arsenal",
+      "coverage": {
+        "possession": true,
+        "shots": true,
+        "shots_on_target": true,
+        "shots_off_target": true,
+        "blocked_shots": true,
+        "corners": true,
+        "fouls": true,
+        "yellow_cards": true,
+        "red_cards": true,
+        "passes": true,
+        "accurate_passes": true,
+        "pass_accuracy": true,
+        "offsides": true,
+        "goalkeeper_saves": true,
+        "expected_goals": true
+      }
+    },
+    {
+      "fixture_id": 1208401,
+      "date": "2025-05-25T15:00:00+00:00",
+      "home_team": "Tottenham",
+      "away_team": "Brighton",
+      "coverage": {
+        "possession": true,
+        "shots": true,
+        "shots_on_target": true,
+        "shots_off_target": true,
+        "blocked_shots": true,
+        "corners": true,
+        "fouls": true,
+        "yellow_cards": true,
+        "red_cards": true,
+        "passes": true,
+        "accurate_passes": true,
+        "pass_accuracy": true,
+        "offsides": true,
+        "goalkeeper_saves": true,
+        "expected_goals": true
+      }
+    },
+    {
+      "fixture_id": 1208395,
+      "date": "2025-05-25T15:00:00+00:00",
+      "home_team": "Ipswich",
+      "away_team": "West Ham",
+      "coverage": {
+        "possession": true,
+        "shots": true,
+        "shots_on_target": true,
+        "shots_off_target": true,
+        "blocked_shots": true,
+        "corners": true,
+        "fouls": true,
+        "yellow_cards": true,
+        "red_cards": true,
+        "passes": true,
+        "accurate_passes": true,
+        "pass_accuracy": true,
+        "offsides": true,
+        "goalkeeper_saves": true,
+        "expected_goals": true
+      }
+    },
+    {
+      "fixture_id": 1208399,
+      "date": "2025-05-25T15:00:00+00:00",
+      "home_team": "Nottingham Forest",
+      "away_team": "Chelsea",
+      "coverage": {
+        "possession": true,
+        "shots": true,
+        "shots_on_target": true,
+        "shots_off_target": true,
+        "blocked_shots": true,
+        "corners": true,
+        "fouls": true,
+        "yellow_cards": true,
+        "red_cards": true,
+        "passes": true,
+        "accurate_passes": true,
+        "pass_accuracy": true,
+        "offsides": true,
+        "goalkeeper_saves": true,
+        "expected_goals": true
+      }
+    }
+  ]
+}

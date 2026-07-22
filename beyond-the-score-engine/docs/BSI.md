@@ -95,8 +95,18 @@ Não pretende substituir tabelas oficiais nem modelos estatísticos existentes, 
 
 ---
 
-# Status
+## Current Status
 
-🚧 Em desenvolvimento.
+The Beyond Score Index is currently under development.
 
-As fórmulas matemáticas ainda serão definidas.
+Version 1 will be based on multiple performance dimensions rather than a single weighted formula.
+
+Planned dimensions:
+
+- Attack
+- Defense
+- Control
+- Efficiency
+- Context
+
+The final specification will be defined after the Data Coverage Audit.
