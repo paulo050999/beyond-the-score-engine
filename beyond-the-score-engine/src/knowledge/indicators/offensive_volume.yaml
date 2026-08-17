@@ -1,0 +1,42 @@
+id: offensive_volume
+name: Offensive Volume
+description: >
+  Evaluates the team's ability to repeatedly transform attacking
+  actions into shooting opportunities.
+
+version: 1.0.0
+status: experimental
+
+competency: creation
+
+question: >
+  How much offensive pressure did the team convert into shooting
+  opportunities?
+
+evidences:
+  - evidence: shot_volume
+    role: primary
+    weight: 0.6
+    required: true
+
+  - evidence: shot_accuracy_pressure
+    role: supporting
+    weight: 0.4
+    required: true
+
+attributes:
+  - attribute: intensity
+    strength: primary
+
+normalization:
+  rule: competition_percentile
+
+aggregation:
+  rule: weighted_mean
+
+availability:
+  rule: all_required_evidences
+
+output:
+  minimum: 0
+  maximum: 100

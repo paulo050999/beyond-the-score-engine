@@ -1,0 +1,35 @@
+id: chance_quality
+name: Chance Quality
+description: >
+  Evaluates the accumulated scoring danger created by a team.
+
+version: 1.0.0
+status: experimental
+
+competency: creation
+
+question: >
+  How much scoring danger did the team create?
+
+evidences:
+  - evidence: accumulated_goal_threat
+    role: primary
+    weight: 1.0
+    required: true
+
+attributes:
+  - attribute: quality
+    strength: primary
+
+normalization:
+  rule: competition_percentile
+
+aggregation:
+  rule: weighted_mean
+
+availability:
+  rule: all_required_evidences
+
+output:
+  minimum: 0
+  maximum: 100

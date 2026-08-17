@@ -1,0 +1,14 @@
+id: quality
+name: Quality
+description: >
+  Represents the value produced by the team's actions.
+
+version: 1.0.0
+status: experimental
+
+question: >
+  How valuable are the actions performed?
+
+scope:
+  - indicator
+  - competency

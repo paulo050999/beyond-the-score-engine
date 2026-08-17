@@ -1,0 +1,22 @@
+id: accumulated_goal_threat
+name: Accumulated Goal Threat
+description: >
+  Represents the total danger of the scoring opportunities
+  created by a team.
+
+version: 1.0.0
+status: experimental
+
+phenomenon: >
+  Accumulated scoring danger.
+
+statistics:
+  - statistic: expected_goals
+    role: primary
+    required: true
+
+contribution:
+  direction: positive
+
+transformation:
+  rule: identity

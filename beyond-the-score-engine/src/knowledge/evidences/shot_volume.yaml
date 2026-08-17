@@ -1,0 +1,22 @@
+id: shot_volume
+name: Shot Volume
+description: >
+  Represents the total number of shooting attempts generated
+  by a team.
+
+version: 1.0.0
+status: experimental
+
+phenomenon: >
+  Ability to generate repeated shooting opportunities.
+
+statistics:
+  - statistic: total_shots
+    role: primary
+    required: true
+
+contribution:
+  direction: positive
+
+transformation:
+  rule: identity

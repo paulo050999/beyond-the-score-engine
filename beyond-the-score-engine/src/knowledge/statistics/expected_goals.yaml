@@ -1,0 +1,16 @@
+id: expected_goals
+name: Expected Goals
+description: >
+  Sum of the estimated scoring probability of all shots taken
+  by a team.
+
+version: 1.0.0
+status: experimental
+
+type: continuous
+unit: goals
+granularity: team_match
+
+value:
+  minimum: 0
+  maximum: null

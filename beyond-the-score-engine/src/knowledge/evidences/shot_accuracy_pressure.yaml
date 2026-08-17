@@ -1,0 +1,22 @@
+id: shot_accuracy_pressure
+name: Shot Accuracy Pressure
+description: >
+  Represents the volume of attempts that reach the target.
+
+version: 1.0.0
+status: experimental
+
+phenomenon: >
+  Ability to turn attacking actions into shots that test
+  the opposing goalkeeper.
+
+statistics:
+  - statistic: shots_on_target
+    role: primary
+    required: true
+
+contribution:
+  direction: positive
+
+transformation:
+  rule: identity

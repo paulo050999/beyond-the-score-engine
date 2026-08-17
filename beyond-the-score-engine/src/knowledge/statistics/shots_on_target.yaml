@@ -1,0 +1,15 @@
+id: shots_on_target
+name: Shots on Target
+description: >
+  Total number of shots directed on target.
+
+version: 1.0.0
+status: experimental
+
+type: integer
+unit: shots
+granularity: team_match
+
+value:
+  minimum: 0
+  maximum: null

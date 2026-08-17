@@ -1,0 +1,21 @@
+id: creation
+name: Chance Creation
+description: >
+  Represents the team's ability to transform attacking actions
+  into dangerous scoring opportunities.
+
+version: 1.0.0
+status: experimental
+
+question: >
+  How effectively does the team create dangerous scoring opportunities?
+
+indicators:
+  - chance_quality
+  - offensive_volume
+aggregation:
+  rule: weighted_mean
+
+output:
+  minimum: 0
+  maximum: 100

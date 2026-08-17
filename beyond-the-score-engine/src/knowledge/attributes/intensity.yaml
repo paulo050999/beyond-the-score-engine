@@ -1,0 +1,15 @@
+id: intensity
+name: Intensity
+description: >
+  Represents the frequency and volume with which a team performs
+  relevant football actions.
+
+version: 1.0.0
+status: experimental
+
+question: >
+  How frequently and persistently are the actions performed?
+
+scope:
+  - indicator
+  - competency
