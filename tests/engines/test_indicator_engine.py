@@ -112,7 +112,6 @@ def test_evaluate_offensive_volume():
         indicator_id="offensive_volume",
         match_statistics={
             "total_shots": 18,
-            "shots_on_target": 7,
         },
         reference_values={
             "shot_volume": [
@@ -124,15 +123,6 @@ def test_evaluate_offensive_volume():
                 18,
                 20,
             ],
-            "shot_accuracy_pressure": [
-                1,
-                2,
-                3,
-                4,
-                5,
-                7,
-                8,
-            ],
         },
     )
 
@@ -140,11 +130,6 @@ def test_evaluate_offensive_volume():
 
     assert (
         result.evidence_scores["shot_volume"]
-        == pytest.approx(78.5714285714)
-    )
-
-    assert (
-        result.evidence_scores["shot_accuracy_pressure"]
         == pytest.approx(78.5714285714)
     )
 

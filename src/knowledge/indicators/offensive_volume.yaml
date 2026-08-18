@@ -16,12 +16,7 @@ question: >
 evidences:
   - evidence: shot_volume
     role: primary
-    weight: 0.6
-    required: true
-
-  - evidence: shot_accuracy_pressure
-    role: supporting
-    weight: 0.4
+    weight: 1.0
     required: true
 
 attributes:
