@@ -1,23 +1,28 @@
 # 🗺️ Beyond the Score Roadmap
 
-> **Building an open-source football analytics platform, one sprint at a time.**
+> **Building an interpretable football performance intelligence platform, one sprint at a time.**
 
 ---
 
 # 🎯 Vision
 
-Beyond the Score aims to evolve from a football data collection tool into a complete football analytics platform capable of generating advanced metrics, rankings, predictive models, dashboards and APIs.
+Beyond the Score aims to evolve from a football data collection project into a complete football intelligence platform capable of evaluating team performance beyond match results.
 
-Each sprint represents a milestone toward that vision.
+The project is built around a central principle:
+
+> **Performance ≠ Result.**
+
+Rather than treating the final score as the primary representation of performance, Beyond the Score models football through competencies, attributes, statistical evidence and interpretable indicators.
 
 ---
 
 # 📌 Project Status
 
 | Version | Sprint | Status |
-|----------|---------|--------|
-| **v0.4.5** | **API Coverage Audit** | ✅ Completed |
-| **Next Version** | **v0.5.0 — Beyond Score Index** | 🚧 Next Milestone |
+|----------|--------|--------|
+| **v0.4.5** | API Coverage Audit | ✅ Completed |
+| **v0.5.0** | Football Performance Model | 🚧 In Development |
+| **MVP** | European Competition Evaluation | 🎯 Current Priority |
 
 ---
 
@@ -71,8 +76,8 @@ Create a reliable data pipeline capable of generating reusable datasets.
 - Fixtures dataset generation
 - CSV export
 - Dataset validation
-- World Cup dataset
-- Team statistics dataset
+- World Cup datasets
+- Team statistics datasets
 
 ---
 
@@ -86,10 +91,10 @@ Transform raw football data into reusable analytical features.
 
 ### Deliverables
 
-- Team Statistics Service
-- Match Features Service
+- TeamStatisticsService
+- MatchFeaturesService
 - Derived metrics
-- Ranking Service
+- RankingService
 - Automated tests
 - Clean Sheets metric
 - Failed To Score metric
@@ -110,158 +115,297 @@ Validate the completeness and reliability of statistical data provided by the AP
 - StatisticsService
 - Statistics normalization
 - Statistics mapping constants
-- API Coverage Audit
+- APICoverageAudit
 - CoverageReport
 - Markdown export
 - JSON export
 - Integration validation
-- Coverage reports
-- 15 automated tests
+- DATA_COVERAGE documentation
 
 ---
 
-# 🚧 Sprint 5 — Beyond Score Index
+# 🚧 Sprint 5 — Football Performance Model
 
-**Status:** Next Sprint
+**Status:** In Development
 
 ### Goal
 
-Develop the first proprietary football performance index.
+Build a general, interpretable and data-aware model for evaluating football performance independently from match results.
 
-### Planned Deliverables
+Sprint 5 represents a major conceptual evolution of Beyond the Score.
 
-- BSI methodology
-- Offensive Score
-- Defensive Score
-- Possession Score
-- Efficiency Score
-- Team Rating
-- BSI Ranking
-- Weight calibration
-- Validation against historical competitions
+The project is no longer centered around the Beyond Score Index itself.
 
----
-
-# ⏳ Sprint 6 — Predictive Analytics
-
-**Status:** Planned
-
-### Goal
-
-Use historical datasets to predict football matches.
-
-### Planned Deliverables
-
-- Team Strength Model
-- Match Prediction
-- Tournament Simulation
-- Win Probability
-- Expected Points
-
----
-
-# ⏳ Sprint 7 — Visualization Platform
-
-**Status:** Planned
-
-### Goal
-
-Expose analytics through interactive dashboards.
-
-### Planned Deliverables
-
-- Streamlit Dashboard
-- Team Comparison
-- Rankings Dashboard
-- BSI Dashboard
-- Match Explorer
-
----
-
-# ⏳ Sprint 8 — API Platform
-
-**Status:** Planned
-
-### Goal
-
-Transform Beyond the Score into a reusable analytics platform.
-
-### Planned Deliverables
-
-- FastAPI
-- REST API
-- Interactive documentation
-- Public endpoints
-- Authentication
-- Rate limiting
-
----
-
-# 🌟 Long-Term Vision
-
-Beyond the Score will become a modular football analytics platform capable of:
-
-- Collecting football data
-- Engineering statistical features
-- Producing advanced rankings
-- Building proprietary metrics
-- Predicting football matches
-- Serving dashboards
-- Providing public APIs
-
----
-
-# 📈 Project Evolution
+Instead, the analytical architecture becomes:
 
 ```text
+Football Performance Model
+        ↓
+Football Knowledge Base
+        ↓
+Indicator Engine
+        ↓
+Competency Scores
+        ↓
+Beyond Score Index
+        ↓
+Beyond Score Ranking
+
+The BSI becomes one implementation built on top of the Football Performance Model.
+
+🧠 Football Performance Model
+Core Principles
+Performance ≠ Result
+Statistics are evidence
+Tactical neutrality
+Multidimensional evaluation
+Interpretability
+Evaluate only what available data can actually measure
+Competencies
+Build-up
+Progression
+Creation
+Finishing
+Defense
+Control
+Attributes
+Precision
+Quality
+Organization
+Cohesion
+Consistency
+Efficiency
+Robustness
+Intensity
+Relation
+🧠 Football Knowledge Base
+
+Status: Initial architecture implemented
+
+The Football Knowledge Base stores football knowledge independently from execution code.
+
+Knowledge Objects
+Competencies
+Indicators
+Evidences
+Statistics
+Attributes
+Rules
+Relationships
+Runtime Architecture
+YAML Definitions
+      ↓
+KnowledgeLoader
+      ↓
+DomainObjectFactory
+      ↓
+Domain Objects
+      ↓
+KnowledgeValidator
+      ↓
+KnowledgeRegistry
+      ↓
+IndicatorEngine
+📊 Indicators
+Chance Quality
+
+Status: Implemented
+
+Evaluates accumulated scoring danger created by a team.
+
+Current foundation:
+
+Expected Goals
+      ↓
+Accumulated Goal Threat
+      ↓
+Chance Quality
+Offensive Volume
+
+Status: Experimental / Implemented
+
+Evaluates offensive production volume.
+
+Current structure:
+
+Total Shots
+      ↓
+Shot Volume
+
+
+Shots on Target
+      ↓
+Shot Accuracy Pressure
+
+Its final conceptual composition remains under review to avoid mixing volume with finishing precision.
+
+Shot Selection
+
+Status: Planned
+
+Belongs to the Finishing competency.
+
+Primary concept:
+
+xG / Shot
+
+Question:
+
+Did the team choose good situations from which to shoot?
+
+🎯 Current MVP Race
+
+The immediate objective is to make Beyond the Score operational for current European competitions.
+
+MVP Pipeline
+Real Match Data
+      ↓
+Canonical Statistics
+      ↓
+Football Knowledge Base
+      ↓
+Indicator Engine
+      ↓
+Competency Scores
+      ↓
+BSI
+      ↓
+Round Rankings
+      ↓
+Public Web Interface
+Immediate Priorities
+Complete essential indicators
+Process real competition data
+Generate competency scores
+Generate BSI
+Generate round rankings
+Handle partial and postponed fixtures
+Publish a functional web interface
+🏆 Round Evaluation
+
+Beyond the Score must support incomplete rounds.
+
+Postponed fixtures are never treated as zero-performance matches.
+
+POSTPONED
+    ↓
+NOT_EVALUATED
+
+Round rankings may therefore have two states:
+
+PARTIAL
+COMPLETE
+
+Season-level comparisons must account for the number of evaluated matches.
+
+⏳ Sprint 6 — Model Validation & Calibration
+
+Status: Planned
+
+Goal
+
+Validate whether the Football Performance Model produces meaningful and stable evaluations.
+
+Planned Deliverables
+Historical competition validation
+Indicator calibration
+Weight analysis
+Sensitivity analysis
+Ranking stability analysis
+Edge-case evaluation
+Model versioning
+⏳ Sprint 7 — Visualization Platform
+
+Status: Planned
+
+Goal
+
+Evolve the MVP interface into a complete football analytics experience.
+
+Planned Deliverables
+Competition explorer
+Match explorer
+Team profiles
+Team comparison
+Indicator visualization
+Competency visualization
+BSI rankings
+Historical performance
+⏳ Sprint 8 — Predictive Intelligence
+
+Status: Planned
+
+Goal
+
+Explore predictive models built on top of the validated performance architecture.
+
+Planned Deliverables
+Team Strength Model
+Match Prediction
+Win Probability
+Expected Points
+Tournament Simulation
+
+Predictive modelling should build on top of validated performance knowledge rather than replace it.
+
+🔭 Long-Term Research
+
+Potential future research areas include:
+
+Player Performance Model
+Manager Performance Model
+Tactical Style Classification
+Team Similarity Engine
+Expected Threat (xT)
+Possession Value
+Elo integration
+Transfer Market Analytics
+Machine Learning models
+📈 Project Evolution
 Genesis
 ████████████████████████ 100%
+
 
 Core API Layer
 ████████████████████████ 100%
 
+
 Data Foundation
 ████████████████████████ 100%
+
 
 Feature Engineering
 ████████████████████████ 100%
 
+
 API Coverage Audit
 ████████████████████████ 100%
 
-Beyond Score Index
-░░░░░░░░░░░░░░░░░░░░░░░░   0%
 
-Predictive Analytics
-░░░░░░░░░░░░░░░░░░░░░░░░   0%
+Football Performance Model
+████████████████░░░░░░░░ IN DEVELOPMENT
+
+
+MVP Race
+████████░░░░░░░░░░░░░░░░ IN DEVELOPMENT
+
+
+Model Validation
+░░░░░░░░░░░░░░░░░░░░░░░░ PLANNED
+
 
 Visualization Platform
-░░░░░░░░░░░░░░░░░░░░░░░░   0%
+░░░░░░░░░░░░░░░░░░░░░░░░ PLANNED
 
-API Platform
-░░░░░░░░░░░░░░░░░░░░░░░░   0%
-```
 
----
+Predictive Intelligence
+░░░░░░░░░░░░░░░░░░░░░░░░ PLANNED
+🏁 Current Milestone
 
-# 🏁 Current Milestone
+Sprint 5 — Football Performance Model
 
-**Sprint 5 — Beyond Score Index**
+Current objective:
 
-The next development phase focuses on building Beyond the Score's first proprietary football metric, transforming statistical data into a complete performance evaluation model.
+Transform football knowledge into an interpretable computational model and deploy the first functional Beyond the Score MVP for real competitions.
 
----
-
-# 🔬 Future Research
-
-- Player Performance Index (PPI)
-- Manager Performance Index
-- Tactical Style Classification
-- Team Similarity Engine
-- Transfer Market Analytics
-- Expected Threat (xT)
-- Possession Value (PV)
-- Elo Rating Integration
-- Machine Learning Models
-
-> **"Football is more than the final score."**
+"Football is more than the final score."
