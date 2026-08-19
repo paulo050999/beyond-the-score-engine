@@ -136,3 +136,35 @@ def test_evaluate_offensive_volume():
     assert result.score == pytest.approx(
         78.5714285714
     )
+
+def test_evaluate_shot_selection():
+    engine = build_engine()
+
+    result = engine.evaluate(
+        indicator_id="shot_selection",
+        match_statistics={
+            "expected_goals": 2.0,
+            "total_shots": 10,
+        },
+        reference_values={
+            "xg_per_shot": [
+                0.05,
+                0.10,
+                0.15,
+                0.20,
+                0.25,
+            ],
+        },
+    )
+
+    assert result.indicator_id == "shot_selection"
+
+    assert (
+        result.evidence_scores["xg_per_shot"]
+        == pytest.approx(70.0)
+    )
+
+    assert result.score == pytest.approx(70.0)
+
+    assert result.used_statistics["expected_goals"] == 2.0
+    assert result.used_statistics["total_shots"] == 10    

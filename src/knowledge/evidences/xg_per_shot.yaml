@@ -1,0 +1,26 @@
+id: xg_per_shot
+name: Expected Goals per Shot
+description: >
+  Represents the average scoring probability of each shooting
+  attempt taken by a team.
+
+version: 1.0.0
+status: experimental
+
+phenomenon: >
+  Average quality of selected shooting opportunities.
+
+statistics:
+  - statistic: expected_goals
+    role: numerator
+    required: true
+
+  - statistic: total_shots
+    role: denominator
+    required: true
+
+contribution:
+  direction: positive
+
+transformation:
+  rule: ratio

@@ -1,0 +1,36 @@
+id: shot_selection
+name: Shot Selection
+description: >
+  Evaluates whether the team chooses high-quality situations
+  from which to attempt shots.
+
+version: 1.0.0
+status: experimental
+
+competency: finishing
+
+question: >
+  Did the team choose good situations from which to shoot?
+
+evidences:
+  - evidence: xg_per_shot
+    role: primary
+    weight: 1.0
+    required: true
+
+attributes:
+  - attribute: quality
+    strength: primary
+
+normalization:
+  rule: competition_percentile
+
+aggregation:
+  rule: weighted_mean
+
+availability:
+  rule: all_required_evidences
+
+output:
+  minimum: 0
+  maximum: 100

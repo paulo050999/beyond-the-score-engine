@@ -1,0 +1,21 @@
+id: finishing
+name: Finishing
+description: >
+  Represents the team's ability to convert attacking situations
+  into well-selected and effective shooting attempts.
+
+version: 1.0.0
+status: experimental
+
+question: >
+  How effectively does the team execute its finishing actions?
+
+indicators:
+  - shot_selection
+
+aggregation:
+  rule: weighted_mean
+
+output:
+  minimum: 0
+  maximum: 100
