@@ -1,5 +1,5 @@
 import pytest
-
+from src.engines.bsi_engine import OffensiveBSIEngine
 from src.engines.competency_engine import CompetencyEngine
 from src.engines.indicator_engine import IndicatorEngine
 from src.knowledge_base.builder import KnowledgeBaseBuilder
@@ -77,6 +77,15 @@ def test_match_statistics_to_competencies_pipeline():
         },
     )
 
+    bsi_engine = OffensiveBSIEngine()
+
+    offensive_bsi = bsi_engine.evaluate(
+        competency_scores={
+            "creation": creation.score,
+            "finishing": finishing.score,
+        },
+    )        
+
     assert chance_quality.score == pytest.approx(70.0)
 
     assert offensive_volume.score == pytest.approx(
@@ -90,3 +99,13 @@ def test_match_statistics_to_competencies_pipeline():
     )
 
     assert finishing.score == pytest.approx(70.0)
+
+    assert offensive_bsi.score == pytest.approx(
+        72.14285714285
+    )
+
+    assert offensive_bsi.competency_scores == {
+        "creation": pytest.approx(74.2857142857),
+        "finishing": pytest.approx(70.0),
+    }    
+
