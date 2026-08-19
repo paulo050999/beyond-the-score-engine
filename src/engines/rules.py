@@ -5,9 +5,29 @@ class RuleExecutionError(Exception):
     """Raised when an execution rule cannot be applied."""
 
 
-def identity(value: float) -> float:
-    return float(value)
+def identity(values: Sequence[float]) -> float:
+    if len(values) != 1:
+        raise RuleExecutionError(
+            "Identity transformation requires exactly one value."
+        )
 
+    return float(values[0])
+
+
+def ratio(values: Sequence[float]) -> float:
+    if len(values) != 2:
+        raise RuleExecutionError(
+            "Ratio transformation requires exactly two values."
+        )
+
+    numerator, denominator = values
+
+    if denominator == 0:
+        raise RuleExecutionError(
+            "Ratio transformation requires a non-zero denominator."
+        )
+
+    return float(numerator) / float(denominator)
 
 def weighted_mean(
     values: Sequence[float],
@@ -66,7 +86,8 @@ class RuleExecutorRegistry:
     def __init__(self):
         self._transformations = {
             "identity": identity,
-        }
+            "ratio": ratio,
+}
 
         self._normalizations = {
             "competition_percentile": competition_percentile,

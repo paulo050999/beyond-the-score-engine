@@ -109,27 +109,24 @@ class IndicatorEngine:
         match_statistics: Mapping[str, float],
         used_statistics: dict,
     ) -> float:
-        if len(evidence.statistics) != 1:
-            raise IndicatorExecutionError(
-                f"Evidence '{evidence.id}' currently requires "
-                f"exactly one statistic."
-            )
+        values = []
 
-        statistic_reference = evidence.statistics[0]
-        statistic_id = statistic_reference.statistic_id
+        for statistic_reference in evidence.statistics:
+            statistic_id = statistic_reference.statistic_id
 
-        try:
-            raw_value = match_statistics[statistic_id]
-        except KeyError as exc:
-            raise MissingRequiredStatisticError(
-                f"Missing required statistic "
-                f"'{statistic_id}' for evidence "
-                f"'{evidence.id}'."
-            ) from exc
+            try:
+                raw_value = match_statistics[statistic_id]
+            except KeyError as exc:
+                raise MissingRequiredStatisticError(
+                    f"Missing required statistic "
+                    f"'{statistic_id}' for evidence "
+                    f"'{evidence.id}'."
+                ) from exc
 
-        used_statistics[statistic_id] = raw_value
+            used_statistics[statistic_id] = raw_value
+            values.append(raw_value)
 
         return self.rules.transform(
             evidence.transformation_rule,
-            raw_value,
+            values,
         )
